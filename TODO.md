@@ -8,4 +8,6 @@
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/
 * get rid of internal recoding
+* dynamically realloc destination string on iconv recoding
+
 

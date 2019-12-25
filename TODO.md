@@ -2,5 +2,6 @@
 * Get rid of --libdir
 * add //TRANSLIT to the conversion
 * add charsetaliases option (for cp866 zoo)
+* rfc2ftn: read X-FTN-CHRS: header to force ftn charset (specially useful for netmail) 
 * transform compiling time options to runtime
 

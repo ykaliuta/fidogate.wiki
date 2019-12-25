@@ -7,4 +7,5 @@
 * get rid of subst.pl, configure can do it
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/
+* get rid of internal recoding
 

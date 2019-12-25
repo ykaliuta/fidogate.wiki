@@ -5,4 +5,6 @@
 * rfc2ftn: read X-FTN-CHRS: header to force ftn charset (specially useful for netmail) 
 * transform compiling time options to runtime
 * get rid of subst.pl, configure can do it
+* split headers to avoid mass rebuilds.
+* revisit code splitting to avoid extra dependencies in common/
 

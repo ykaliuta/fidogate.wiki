@@ -1,8 +1,10 @@
 
 * Get rid of --libdir (based on the comment from bounce.c "Bounce mails for various reasons, using LIBDIR/bounce.XXX messages" it was used for extra files, but they are in sysconfdir now)
 * add //TRANSLIT to the conversion
-* add charsetaliases option (for cp866 zoo)
-* rfc2ftn: read X-FTN-CHRS: header to force ftn charset (specially useful for netmail) 
+* add CharsetAliasesFSC option mostly for cp866 zoo to canonize FTN charset, syntax
+```CharsetAliasesFSC <canonical name> <list of aliases>```. Canonical name will be used as a value for CHRS kludge
+* add CharsetMap option to map iconv names to FTN names if iconv does not support it directly. Iconv should support rfc-2045 names directly, but it may be not the case for ftn. Syntax ```CharsetMap <FSC name> <RFC name>```
+* rfc2ftn: read X-FTN-CHRS: header to force ftn charset (especially useful for netmail) 
 * transform compiling time options to runtime
 * get rid of subst.pl, configure can do it
 * split headers to avoid mass rebuilds.

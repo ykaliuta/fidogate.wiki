@@ -1,5 +1,5 @@
 
-* Get rid of --libdir
+* Get rid of --libdir (based on the comment from bounce.c "Bounce mails for various reasons, using LIBDIR/bounce.XXX messages" it was used for extra files, but they are in sysconfdir now)
 * add //TRANSLIT to the conversion
 * add charsetaliases option (for cp866 zoo)
 * rfc2ftn: read X-FTN-CHRS: header to force ftn charset (specially useful for netmail) 

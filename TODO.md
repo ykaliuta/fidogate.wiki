@@ -13,5 +13,6 @@
 * dynamically realloc destination string on iconv recoding
 * do not put non-ascii symbols from ftn "from" to email
 * more flexible ftnoutpkt
+* fix reading fsc-0048 pkts. Question, should it write that format
 
 

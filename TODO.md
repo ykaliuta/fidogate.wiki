@@ -9,6 +9,7 @@
 * dynamically realloc destination string on iconv recoding
 * do not put non-ascii symbols from ftn "from" to email
 * fix reading fsc-0048 pkts. Question, should it write that format
+* force particular FSC charset mapping per area (for IBMPC->CP866 in broken cyrillic setups)
 
 On staging:
 * more flexible ftnoutpkt

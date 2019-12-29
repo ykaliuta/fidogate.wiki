@@ -8,10 +8,9 @@
 * get rid of internal recoding
 * dynamically realloc destination string on iconv recoding
 * do not put non-ascii symbols from ftn "from" to email
-* fix reading fsc-0048 pkts. Question, should it write that format
-* force particular FSC charset mapping per area (for IBMPC->CP866 in broken cyrillic setups)
 
 On staging:
+* fix reading fsc-0048 pkts. Question, should it write that format
 * more flexible ftnoutpkt
 * add //TRANSLIT to the conversion
 * add CharsetAliasesFSC option mostly for cp866 zoo to canonize FTN charset, syntax

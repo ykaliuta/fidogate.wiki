@@ -1,6 +1,5 @@
 
 * transform compiling time options to runtime
-* get rid of subst.pl replacements (keep code generation), configure can do it
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/
 * get rid of internal recoding

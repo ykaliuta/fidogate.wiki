@@ -1,4 +1,4 @@
-
+* ftn2rfc: implement parsing TZUTC
 * transform compiling time options to runtime
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/

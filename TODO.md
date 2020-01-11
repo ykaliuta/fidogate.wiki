@@ -1,10 +1,10 @@
-* ftn2rfc: implement parsing TZUTC
 * transform compiling time options to runtime
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/
 * get rid of internal recoding
 
 On staging:
+* ftn2rfc: implement parsing TZUTC
 * make possible to configure binkey outbound subdirs, not only basedir (to get rid of the packaging patch)
   (it is not needed, just INBOUND and PINBOUND parameters in the config)
 * fix msg's long names/subject handling (read till \0, not just limit, otherwise rest of the long subject becomes the first line of the message with is critical for echo where AREA: should be). Implemented like in hpt -- move pkt to bad

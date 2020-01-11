@@ -3,10 +3,10 @@
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/
 * get rid of internal recoding
-* fix msg's long names/subject handling (read till \0, not just limit, otherwise rest of the long subject becomes the first line of the message with is critical for echo where AREA: should be)
 * make possible to configure binkey outbound subdirs, not only basedir (to get rid of the packaging patch)
 
 On staging:
+* fix msg's long names/subject handling (read till \0, not just limit, otherwise rest of the long subject becomes the first line of the message with is critical for echo where AREA: should be). Implemented like in hpt -- move pkt to bad
 * do not put non-ascii symbols from ftn "from" to email. Implemented with FallbackUsername option.
 * Get rid of --libdir (based on the comment from bounce.c "Bounce mails for various reasons, using LIBDIR/bounce.XXX messages" it was used for extra files, but they are in sysconfdir now)
 * rfc2ftn: read X-FTN-CHRS: header to force ftn charset (especially useful for netmail)

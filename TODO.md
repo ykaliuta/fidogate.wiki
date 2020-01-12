@@ -1,9 +1,9 @@
 * transform compiling time options to runtime
 * split headers to avoid mass rebuilds.
 * revisit code splitting to avoid extra dependencies in common/
-* get rid of internal recoding
 
 On staging:
+* get rid of internal recoding
 * ftn2rfc: implement parsing TZUTC
 * make possible to configure binkey outbound subdirs, not only basedir (to get rid of the packaging patch)
   (it is not needed, just INBOUND and PINBOUND parameters in the config)

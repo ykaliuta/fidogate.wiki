@@ -1,3 +1,4 @@
+* fido style message id via history db
 * better masks for routing
 * transform compiling time options to runtime
 * split headers to avoid mass rebuilds.

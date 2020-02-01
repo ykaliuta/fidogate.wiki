@@ -1,3 +1,4 @@
+* fix charset in ^ARFC-Content-Type
 * fido style message id via history db
 * better masks for routing
 * transform compiling time options to runtime

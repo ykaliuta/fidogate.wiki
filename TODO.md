@@ -1,3 +1,4 @@
+* split msg names/subject buffers and fields lengths completely
 * list gated headers in config, no rfc levels
 * fix charset in ^ARFC-Content-Type
 * fido style message id via history db

@@ -1,3 +1,4 @@
+* correct time for rfc2ftn
 * split msg names/subject buffers and fields lengths completely
 * add tests for splitting names/subject buffers
 * add tests for crossposting (requires cmp-pkt improving)

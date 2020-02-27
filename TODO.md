@@ -1,3 +1,4 @@
+* use only \r (not \r\n) for PKTs
 * correct time for rfc2ftn
 * split msg names/subject buffers and fields lengths completely
 * add tests for splitting names/subject buffers

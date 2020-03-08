@@ -1,4 +1,3 @@
-* use only \r (not \r\n) for PKTs
 * correct time for rfc2ftn
 * split msg names/subject buffers and fields lengths completely
 * add tests for splitting names/subject buffers
@@ -12,6 +11,7 @@
 * revisit code splitting to avoid extra dependencies in common/
 
 On staging:
+* use only \r (not \r\n) for PKTs
 * get rid of internal recoding
 * ftn2rfc: implement parsing TZUTC
 * make possible to configure binkey outbound subdirs, not only basedir (to get rid of the packaging patch)

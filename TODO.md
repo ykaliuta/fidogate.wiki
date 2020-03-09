@@ -1,4 +1,5 @@
-* correct time for rfc2ftn
+* allow more mime sections (image ...)
+* correct time for rfc2ftn, fix timezone names suffix parsing
 * list gated headers in config, no rfc levels
 * fix charset in ^ARFC-Content-Type
 * fido style message id via history db

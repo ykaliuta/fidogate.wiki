@@ -1,3 +1,5 @@
+* revisit locking, it happens that areas.bbs deleted completely
+* check date parser for Date: Wed, 11 Mar 2020 05:45:29 -0700 (PDT)
 * allow more mime sections (image ...)
 * list gated headers in config, no rfc levels
 * fix charset in ^ARFC-Content-Type

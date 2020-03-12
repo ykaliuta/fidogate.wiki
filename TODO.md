@@ -1,5 +1,4 @@
 * revisit locking, it happens that areas.bbs deleted completely
-* check date parser for Date: Wed, 11 Mar 2020 05:45:29 -0700 (PDT)
 * allow more mime sections (image ...)
 * list gated headers in config, no rfc levels
 * fix charset in ^ARFC-Content-Type
@@ -10,6 +9,7 @@
 * revisit code splitting to avoid extra dependencies in common/
 
 On staging:
+* check date parser for Date: Wed, 11 Mar 2020 05:45:29 -0700 (PDT)
 * correct time for rfc2ftn, fix timezone names suffix parsing
 * split msg names/subject buffers and fields lengths completely
 * add tests for splitting names/subject buffers

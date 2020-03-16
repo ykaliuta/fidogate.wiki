@@ -1,3 +1,4 @@
+* disable cvt_user_name()
 * revisit locking, it happens that areas.bbs deleted completely
 * allow more mime sections (image ...)
 * list gated headers in config, no rfc levels

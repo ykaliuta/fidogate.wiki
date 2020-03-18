@@ -1,3 +1,4 @@
+* check different charset for headers and body (body 8 bit)
 * disable cvt_user_name()
 * revisit locking, it happens that areas.bbs deleted completely
 * allow more mime sections (image ...)

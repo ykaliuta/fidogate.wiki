@@ -1,5 +1,4 @@
-* check different charset for headers and body (body 8 bit)
-* disable cvt_user_name()
+* option to use ^ARFC-Content_Type's charset as output charset
 * revisit locking, it happens that areas.bbs deleted completely
 * allow more mime sections (image ...)
 * list gated headers in config, no rfc levels
@@ -11,6 +10,8 @@
 * revisit code splitting to avoid extra dependencies in common/
 
 On staging:
+* check different charset for headers and body (body 8 bit)
+* disable cvt_user_name() for real name
 * check date parser for Date: Wed, 11 Mar 2020 05:45:29 -0700 (PDT)
 * correct time for rfc2ftn, fix timezone names suffix parsing
 * split msg names/subject buffers and fields lengths completely
